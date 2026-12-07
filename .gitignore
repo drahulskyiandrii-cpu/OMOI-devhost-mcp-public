@@ -1,0 +1,17 @@
+node_modules/
+.npm-cache/
+.env
+.env.*
+!.env.example
+coverage/
+*.log
+.devhost/
+context-index-v1.json
+.serena/
+
+.devhost-state/
+audit.jsonl
+pairing.json
+write-proposals/
+context-index-v1*.json
+capabilities-*.sqlite*

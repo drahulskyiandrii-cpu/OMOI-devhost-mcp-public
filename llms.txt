@@ -1,0 +1,56 @@
+# Dev Host MCP (devhost-mcp)
+
+> Local, read-first Model Context Protocol (MCP) server for token saving, context compression, incremental TypeScript/JavaScript symbol & import indexing, PageRank repo maps, semantic/lexical code search, and approval-gated file writes for AI coding agents (Claude Code, Codex CLI, Gemini CLI, OpenCode, Cursor, GitHub Copilot).
+
+Dev Host MCP sits between LLM coding agents and raw filesystem reads. Instead of reading entire files or running unbounded grep commands, agents query an incremental local Context Engine (`context-index-v1.json`) that validates Git HEAD freshness for core operations and returns token-budgeted repo maps, impact graphs, related tests, paginated ripgrep searches with completeness flags, and bounded line ranges.
+
+The profile defaults to advanced (28 tools); the default exposure profile has 10 tools.
+
+## Core Documentation
+
+- [README (English)](./README.md): Overview, features implemented in v0.5.0, 28 MCP tools reference table, quick start, client configs, comparison with Serena/Aider/Repomix/ast-grep/Sourcegraph, and profile/worktree notes.
+- [README (Русский)](./README.ru.md): Пошаговое описание и установка простыми словами на русском языке.
+- [README (Deutsch)](./README.de.md): German overview, installation, architecture, tool reference and security.
+- [German client guides](./docs/clients/README.de.md): All 24 client configuration guides.
+- [Benchmarks](./docs/benchmarks.md): Historical observations and reproducible local measurements.
+- [Release verification](./docs/verification.md): Tests, client checks and limitations.
+- [Guide for People](./docs/for-people.md): Beginner-friendly installation guide, verification steps, and troubleshooting table.
+- [Guide for AI Agents](./docs/for-agents.md): Recommended tool call sequence (`project_state` → `exact_search`/`find_symbol` → `related_tests` → `read_range`), how to interpret `freshness` and `truncated`/`perFileCapMaybeReached`, and anti-patterns to avoid.
+- [Configuration Reference](./docs/configuration.md): Environment variables (`OMOI_PROJECT_ROOT`, `OMOI_PROJECT_BRANCH`, `OMOI_DEV_HOST_STATE_DIR`, `OMOI_SERENA_EXE`, etc.) and profile loading, tool profiles, and project/worktree selection.
+- [Architecture](./docs/architecture.md): Current v0.5.0 architecture (`server.mjs`, `core.mjs`, `context-engine.mjs`, `freshness.mjs`, `write-policy.mjs`) and implemented project/worktree router and worker support; document-search tools are not registered and background sync is not implemented.
+- [Security Model](./docs/security.md): Canonical `realpath` root jail, blocked sensitive write targets, out-of-band human approval for `PROJECT_WRITE`, and SHA-256 fingerprinted audit logging. Not an OS sandbox; verify only trusted repositories.
+
+## Client Setup Guides
+
+- [Claude Code](./docs/clients/claude-code.md): `.mcp.json` and `claude mcp add` setup.
+- [Codex CLI](./docs/clients/codex.md): `~/.codex/config.toml` setup.
+- [Gemini CLI](./docs/clients/gemini-cli.md): `~/.gemini/settings.json` `mcpServers` setup.
+- [OpenCode](./docs/clients/opencode.md): `opencode.json` (`type: "local"`) setup.
+- [Cursor](./docs/clients/cursor.md): `.cursor/mcp.json` setup.
+- [Windsurf](./docs/clients/windsurf.md): MCP client setup.
+- [Cline](./docs/clients/cline.md): MCP client setup.
+- [Roo Code](./docs/clients/roo-code.md): MCP client setup.
+- [Kilo Code](./docs/clients/kilo-code.md): MCP client setup.
+- [Continue](./docs/clients/continue.md): MCP client setup.
+- [Zed](./docs/clients/zed.md): MCP client setup.
+- [Claude Desktop](./docs/clients/claude-desktop.md): MCP client setup.
+- [JetBrains](./docs/clients/jetbrains.md): MCP client setup.
+- [Goose](./docs/clients/goose.md): MCP client setup.
+- [Amp](./docs/clients/amp.md): MCP client setup.
+- [Kiro](./docs/clients/kiro.md): MCP client setup.
+- [Qwen Code](./docs/clients/qwen-code.md): MCP client setup.
+- [Crush](./docs/clients/crush.md): MCP client setup.
+- [Warp](./docs/clients/warp.md): MCP client setup.
+- [Augment Code](./docs/clients/augment.md): MCP client setup.
+- [Trae](./docs/clients/trae.md): MCP client setup.
+- [Visual Studio](./docs/clients/visual-studio.md): MCP client setup.
+- [Antigravity IDE](./docs/clients/antigravity.md): MCP client setup.
+- [GitHub Copilot](./docs/clients/copilot.md): Copilot CLI (`mcp-config.json`) and VS Code (`.vscode/mcp.json`) setup.
+
+## Repository Policies
+
+- [Agent Instructions (AGENTS.md)](./AGENTS.md)
+- [Claude Code Instructions (CLAUDE.md)](./CLAUDE.md)
+- [Security Policy (SECURITY.md)](./SECURITY.md)
+- [Contributing Guide (CONTRIBUTING.md)](./CONTRIBUTING.md)
+- [Changelog (CHANGELOG.md)](./CHANGELOG.md)

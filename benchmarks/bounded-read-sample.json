@@ -1,0 +1,27 @@
+{
+  "benchmark": "bounded-read-v1",
+  "node": "v24.20.0",
+  "platform": "win32",
+  "arch": "x64",
+  "fixture": {
+    "totalLines": 2000,
+    "start": 995,
+    "end": 1005
+  },
+  "repeats": 20,
+  "oracle": "all returned source ranges exactly equal the expected range",
+  "fullFileBytes": 111991,
+  "conventionalBoundedTextBytes": 606,
+  "mcpResultJsonBytes": {
+    "min": 1039,
+    "p50": 1039,
+    "max": 1039
+  },
+  "mcpResultBytesReductionVsFullFilePercent": 99.072,
+  "firstCallMs": 11.358,
+  "warmCallMs": {
+    "p50": 2.81,
+    "p95": 3.537
+  },
+  "limitations": "Synthetic known-range task; byte counts, not model tokens. MCP response JSON includes metadata, but not request, tool schemas, transport framing or model prompts. Full-file baseline is intentionally unbounded; conventional bounded text is shown separately. Timings are local MCP calls only."
+}

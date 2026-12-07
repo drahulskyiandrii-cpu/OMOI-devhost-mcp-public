@@ -1,0 +1,233 @@
+{
+  "scope": "Historical development audit, mixed internal builds and workloads; not a controlled benchmark of the standalone release. No raw records or identifiers are included.",
+  "from_utc_date": "2026-09-26",
+  "through_utc_date": "2026-12-07",
+  "malformed_records_skipped": 1,
+  "overall": {
+    "calls": 61518,
+    "successful": 59377,
+    "failed": 2141,
+    "successful_timed_calls": 59377,
+    "p50_ms": 222,
+    "p95_ms": 5541
+  },
+  "tools": {
+    "apply_project_write": {
+      "calls": 1,
+      "successful": 0,
+      "failed": 1,
+      "successful_timed_calls": 0,
+      "p50_ms": null,
+      "p95_ms": null
+    },
+    "build_context_pack": {
+      "calls": 3,
+      "successful": 0,
+      "failed": 3,
+      "successful_timed_calls": 0,
+      "p50_ms": null,
+      "p95_ms": null
+    },
+    "capability": {
+      "calls": 49,
+      "successful": 49,
+      "failed": 0,
+      "successful_timed_calls": 49,
+      "p50_ms": 16,
+      "p95_ms": 79
+    },
+    "changed_symbols": {
+      "calls": 24,
+      "successful": 24,
+      "failed": 0,
+      "successful_timed_calls": 24,
+      "p50_ms": 2021,
+      "p95_ms": 3536
+    },
+    "context_bundle": {
+      "calls": 1122,
+      "successful": 1114,
+      "failed": 8,
+      "successful_timed_calls": 1114,
+      "p50_ms": 1490,
+      "p95_ms": 4637
+    },
+    "context_index_status": {
+      "calls": 12286,
+      "successful": 12283,
+      "failed": 3,
+      "successful_timed_calls": 12283,
+      "p50_ms": 579,
+      "p95_ms": 5176
+    },
+    "exact_search": {
+      "calls": 16399,
+      "successful": 16135,
+      "failed": 264,
+      "successful_timed_calls": 16135,
+      "p50_ms": 356,
+      "p95_ms": 5080
+    },
+    "file_diagnostics": {
+      "calls": 9,
+      "successful": 2,
+      "failed": 7,
+      "successful_timed_calls": 2,
+      "p50_ms": 8280,
+      "p95_ms": 13156
+    },
+    "find_references": {
+      "calls": 43,
+      "successful": 43,
+      "failed": 0,
+      "successful_timed_calls": 43,
+      "p50_ms": 32998,
+      "p95_ms": 81782
+    },
+    "find_symbol": {
+      "calls": 1217,
+      "successful": 1129,
+      "failed": 88,
+      "successful_timed_calls": 1129,
+      "p50_ms": 965,
+      "p95_ms": 33767
+    },
+    "git_diff": {
+      "calls": 2619,
+      "successful": 2614,
+      "failed": 5,
+      "successful_timed_calls": 2614,
+      "p50_ms": 67,
+      "p95_ms": 459
+    },
+    "git_status": {
+      "calls": 272,
+      "successful": 272,
+      "failed": 0,
+      "successful_timed_calls": 272,
+      "p50_ms": 132,
+      "p95_ms": 2974
+    },
+    "impact_context": {
+      "calls": 361,
+      "successful": 305,
+      "failed": 56,
+      "successful_timed_calls": 305,
+      "p50_ms": 1071,
+      "p95_ms": 8941
+    },
+    "prepare_project_write": {
+      "calls": 4,
+      "successful": 0,
+      "failed": 4,
+      "successful_timed_calls": 0,
+      "p50_ms": null,
+      "p95_ms": null
+    },
+    "project_doctor": {
+      "calls": 62,
+      "successful": 62,
+      "failed": 0,
+      "successful_timed_calls": 62,
+      "p50_ms": 7293,
+      "p95_ms": 15396
+    },
+    "project_state": {
+      "calls": 3930,
+      "successful": 3898,
+      "failed": 32,
+      "successful_timed_calls": 3898,
+      "p50_ms": 128,
+      "p95_ms": 6575
+    },
+    "project_write_status": {
+      "calls": 1154,
+      "successful": 1154,
+      "failed": 0,
+      "successful_timed_calls": 1154,
+      "p50_ms": 1,
+      "p95_ms": 483
+    },
+    "read_range": {
+      "calls": 18655,
+      "successful": 17124,
+      "failed": 1531,
+      "successful_timed_calls": 17124,
+      "p50_ms": 2,
+      "p95_ms": 577
+    },
+    "read_ranges": {
+      "calls": 1038,
+      "successful": 995,
+      "failed": 43,
+      "successful_timed_calls": 995,
+      "p50_ms": 8,
+      "p95_ms": 54
+    },
+    "refresh_context_index": {
+      "calls": 6,
+      "successful": 6,
+      "failed": 0,
+      "successful_timed_calls": 6,
+      "p50_ms": 1214,
+      "p95_ms": 4087
+    },
+    "related_tests": {
+      "calls": 1066,
+      "successful": 977,
+      "failed": 89,
+      "successful_timed_calls": 977,
+      "p50_ms": 883,
+      "p95_ms": 10270
+    },
+    "repo_map": {
+      "calls": 56,
+      "successful": 55,
+      "failed": 1,
+      "successful_timed_calls": 55,
+      "p50_ms": 743,
+      "p95_ms": 9672
+    },
+    "rollback_project_write": {
+      "calls": 1,
+      "successful": 0,
+      "failed": 1,
+      "successful_timed_calls": 0,
+      "p50_ms": null,
+      "p95_ms": null
+    },
+    "structural_search": {
+      "calls": 1,
+      "successful": 1,
+      "failed": 0,
+      "successful_timed_calls": 1,
+      "p50_ms": 717,
+      "p95_ms": 717
+    },
+    "subsystem_context": {
+      "calls": 21,
+      "successful": 20,
+      "failed": 1,
+      "successful_timed_calls": 20,
+      "p50_ms": 713,
+      "p95_ms": 4478
+    },
+    "symbol_overview": {
+      "calls": 1105,
+      "successful": 1102,
+      "failed": 3,
+      "successful_timed_calls": 1102,
+      "p50_ms": 5275,
+      "p95_ms": 10920
+    },
+    "verify_subsystem": {
+      "calls": 14,
+      "successful": 13,
+      "failed": 1,
+      "successful_timed_calls": 13,
+      "p50_ms": 41589,
+      "p95_ms": 183665
+    }
+  },
+  "percentiles": "Nearest-rank percentiles, successful timed calls only. Failures are retained in counts; may include expected invalid requests and rejected operations."
+}
